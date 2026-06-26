@@ -1,0 +1,17 @@
+<header class="toolbar">
+  <span class="title">{{ title() }}</span>
+
+  <span class="spacer"></span>
+
+  @for (def of annotationTypes; track def.type) {
+    <button type="button" class="action" (click)="add.emit(def.type)">+ {{ def.label }}</button>
+  }
+
+  <div class="zoom">
+    <button type="button" (click)="zoomOut.emit()" title="Zoom out">-</button>
+    <span class="level">{{ zoomPercent() }}</span>
+    <button type="button" (click)="zoomIn.emit()" title="Zoom in">+</button>
+  </div>
+
+  <button type="button" class="action save" (click)="save.emit()">Save</button>
+</header>

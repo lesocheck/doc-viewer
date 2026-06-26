@@ -1,0 +1,7 @@
+<div class="page" [style.width.px]="width()">
+  <img class="image" [src]="page().imageUrl" [alt]="'Page ' + page().number" draggable="false" />
+  @for (annotation of annotations(); track annotation.id) {
+    <app-annotation-host [annotation]="annotation" />
+  }
+</div>
+

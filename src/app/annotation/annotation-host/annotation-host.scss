@@ -1,0 +1,32 @@
+:host {
+  position: absolute;
+  display: inline-block;
+}
+
+.chrome {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  display: flex;
+  gap: 4px;
+  font-size: 11px;
+
+  .move {
+    cursor: move;
+    padding: 1px 6px;
+    border-radius: 3px;
+    background: #00897b;
+    color: #fff;
+    user-select: none;
+  }
+
+  .delete {
+    padding: 1px 6px;
+    border: none;
+    border-radius: 3px;
+    background: #e53935;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+  }
+}

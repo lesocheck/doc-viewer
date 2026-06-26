@@ -1,0 +1,18 @@
+@let doc = document();
+@if (doc) {
+  <app-viewer-toolbar
+    [title]="doc.name"
+    [zoom]="zoom()"
+    (zoomIn)="zoomIn()"
+    (zoomOut)="zoomOut()"
+    (add)="addAnnotation($event)"
+    (save)="save()"
+  />
+  <main #scroller class="pages">
+    @for (page of doc.pages; track page.number) {
+      <app-document-page [page]="page" [zoom]="zoom()" />
+    }
+  </main>
+} @else {
+  <p class="status">Loading</p>
+}

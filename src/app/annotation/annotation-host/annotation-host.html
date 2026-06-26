@@ -1,0 +1,7 @@
+<div class="chrome">
+  <span class="move">move</span>
+  <button class="delete" type="button" (pointerdown)="$event.stopPropagation()" (click)="remove()">
+    delete
+  </button>
+</div>
+<ng-container [ngComponentOutlet]="content()" [ngComponentOutletInputs]="contentInputs()" />
